@@ -249,4 +249,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/adii-ctrl/MyLeet/tree/master/0141-linked-list-cycle) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/adii-ctrl/MyLeet/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
